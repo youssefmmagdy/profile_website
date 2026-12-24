@@ -1,0 +1,388 @@
+
+%-------------------------
+% Resume in Latex
+% Author : Jake Gutierrez
+% Based off of: https://github.com/sb2nov/resume
+% License : MIT
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+
+\newcommand{\resumeItem}[1]{
+  \item\small{{#1 \vspace{-2pt}}}
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabularx}{0.97\textwidth}{@{}>{\raggedright\arraybackslash\hyphenpenalty=10000}X@{\hspace{1em}}r@{}}
+      \small#1 & #2 \\
+    \end{tabularx}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{
+  \begin{itemize}[leftmargin=0.15in, label={}]
+}
+
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+
+\newcommand{\resumeItemListEnd}{
+  \end{itemize}\vspace{-5pt}
+}
+
+%-------------------------------------------
+%%%%%% RESUME STARTS HERE %%%%%%%%%%%%%%%%%%%
+
+\begin{document}
+
+%----------HEADING----------
+
+\begin{center}
+    \textbf{\Huge \scshape Youssef Magdy} \\ \vspace{1pt}
+
+    \href{https://linkedin.com/in/youssefmmagdy}{\underline{LinkedIn}} $|$
+    \href{https://github.com/youssefmmagdy}{\underline{GitHub}} $|$
+    \href{https://magdy.io}{\underline{magdy.io}}
+\end{center}
+
+%-----------EDUCATION-----------
+\section{Education}
+\resumeSubHeadingListStart
+
+    \resumeSubheading
+      {German University in Cairo}{Cairo, Egypt}
+      {B.Sc. in Computer Engineering \textemdash{} GPA: 1.6 (German Scale, equiv. A-)}
+      {Aug. 2021 -- Jul. 2026}
+
+    \resumeSubheading
+      {German International University in Berlin (GIU Berlin)}{Berlin, Germany}
+      {Computer Engineering \textemdash{} Final Three Semesters}
+      {Oct. 2025 -- Jul. 2026}
+
+\resumeSubHeadingListEnd
+
+%-----------EXPERIENCE-----------
+
+\section{Experience}
+
+\resumeSubHeadingListStart
+
+    \resumeSubheading
+      {Freelance AI \& Software Developer}{Dec 2026 -- Present}
+      {Upwork}{Remote}
+      \resumeItemListStart
+        \resumeItem{Developing \textbf{AI-powered solutions} and automated workflows tailored to client business requirements}
+        \resumeItem{Building \textbf{AI agents} with knowledge retrieval, external tool integrations, appointment management, and human-in-the-loop capabilities}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Junior Teaching Assistant \textemdash{} Data Structures \& Algorithms}
+      {Sep 2024 -- Dec 2024}
+      {German University in Cairo}{Cairo, Egypt}
+      \resumeItemListStart
+        \resumeItem{Mentored 50+ students in weekly problem-solving sessions, improving average assignment scores by reinforcing algorithmic thinking and code quality}
+        \resumeItem{Provided structured feedback on algorithmic implementations and supported students in debugging complex data structure problems}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Software Developer Intern}{Oct 2023 -- Nov 2023}
+      {Hotel Am Borsigturm}{Berlin, Germany}
+      \resumeItemListStart
+        \resumeItem{Developed a responsive frontend website using HTML5 and Tailwind CSS, improving the hotel's digital presence}
+        \resumeItem{Built an automated PDF generator that reduced manual document creation time by 80\%, streamlining internal workflows}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Technical Support Intern}{Jul 2024 -- Aug 2024}
+      {Orange Business}{Cairo, Egypt}
+      \resumeItemListStart
+        \resumeItem{Resolved real client support tickets for enterprise cloud and network security products in a fast-paced NOC environment}
+        \resumeItem{Gained hands-on experience with AWS Cloud Architecture, IAM policies, and network security protocols}
+      \resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+%-----------PROJECTS-----------
+
+\section{Projects}
+
+\resumeSubHeadingListStart
+
+  %-----------DELEGIVO-----------
+
+  \resumeProjectHeading
+    {\textbf{Delegivo \textemdash{} AI Customer Service Platform} $|$
+    \emph{Next.js, FastAPI, PostgreSQL, pgvector, OpenAI}}
+    {\href{https://delegivo.com}{\underline{delegivo.com}}}
+
+    \resumeItemListStart
+
+      \resumeItem{Built and launched a \textbf{multi-tenant SaaS} that turns a business's documents and website into an AI customer service agent, answering with \textbf{cited sources} in the customer's language, including Egyptian Arabic}
+
+      \resumeItem{Engineered a \textbf{RAG} pipeline with \textbf{FastAPI}, \textbf{Celery} workers, and \textbf{pgvector} embeddings, isolating tenants through \textbf{PostgreSQL} row-level security}
+
+      \resumeItem{Connected the agent to \textbf{WhatsApp}, \textbf{Telegram}, \textbf{Shopify}, WooCommerce, and Google Calendar, enabling order lookups and bookings from the chat}
+
+      \resumeItem{Developed a \textbf{Next.js} team inbox with \textbf{human takeover} over \textbf{WebSockets}, letting staff join a conversation with its full history and hand it back to the AI}
+
+    \resumeItemListEnd
+
+  %-----------AI CUSTOMER SERVICE AGENT-----------
+
+  \resumeProjectHeading
+    {\textbf{AI-Powered Customer Service \& Booking Agent} $|$
+    \emph{n8n, LLMs, Telegram, Google APIs}}
+    {\href{https://lnkd.in/p/ezGYDg6F}{\underline{Demo}}}
+
+    \resumeItemListStart
+
+      \resumeItem{Developed an AI-powered customer service agent for an \textbf{Upwork client}, automating customer inquiries, appointment scheduling, and rescheduling through Telegram}
+
+      \resumeItem{Designed an agentic workflow using \textbf{n8n}, LLM tool calling, webhooks, and external API integrations to automate business operations}
+
+      \resumeItem{Integrated \textbf{Google Docs} as a company knowledge base, \textbf{Google Calendar} for availability checks and appointment management, and \textbf{Google Sheets} for booking records}
+
+      \resumeItem{Implemented a \textbf{Human Handoff} mechanism, enabling seamless escalation from AI-driven conversations to human customer support via Telegram}
+
+    \resumeItemListEnd
+
+  %-----------DEEN PARTY-----------
+
+  \resumeProjectHeading
+    {\textbf{Deen Party \textemdash{} Social Party Game App} $|$
+    \emph{Flutter, Dart, FastAPI, PostgreSQL, Nakama, LiveKit, Gemini, Docker, React}}
+    {\href{https://github.com/Emircan1122/Hot_Shawarma}{\underline{GitHub}}}
+
+    \resumeItemListStart
+
+      \resumeItem{Co-developing a cross-platform mobile party-game app with \textbf{15+ real-time multiplayer game modes}, personally authoring \textbf{80\%} of a 300+ commit codebase spanning the mobile client, backend, and admin tooling in a two-person team}
+
+      \resumeItem{Built the client in \textbf{Flutter} with \textbf{Riverpod} state management, backed by a \textbf{Nakama} authoritative realtime server with custom \textbf{Lua} RPC modules for leaderboards, entitlements, and chat moderation over WebSocket matches}
+
+      \resumeItem{Engineered a \textbf{Python FastAPI} backend on \textbf{PostgreSQL} serving 28,000+ content items, a server-authoritative in-app economy, a \textbf{Gemini}-powered AI companion, \textbf{LiveKit} voice rooms, and in-app purchase receipt verification for Google Play and the App Store}
+
+      \resumeItem{Implemented on-device computer vision with a quantized \textbf{YOLO} model via \textbf{TensorFlow Lite} for real-time face tracking in a camera-based Quran recitation game, optimizing inference to sustain smooth frame rates on mid-range phones}
+
+      \resumeItem{Developed a \textbf{React} + \textbf{TypeScript} admin CMS and an event analytics pipeline with partitioned tables and daily rollups, powering content operations and product dashboards}
+
+    \resumeItemListEnd
+
+  %-----------FREEDANCE-----------
+
+  \resumeProjectHeading
+    {\textbf{FreeDance \textemdash{} Freelance Marketplace Platform} $|$
+    \emph{Spring Boot, PostgreSQL, MongoDB, Neo4j, Redis, Kafka, RabbitMQ, Kubernetes}}
+    {}
+
+    \resumeItemListStart
+
+      \resumeItem{Served as \textbf{Scrum Master}, driving Agile delivery across a multi-engineer team with sprint planning, backlog grooming, and cross-functional coordination throughout the full project lifecycle}
+
+      \resumeItem{Designed a two-sided marketplace connecting freelancers with clients via 5 core Spring Boot microservices: \textbf{User}, \textbf{Job}, \textbf{Proposal}, \textbf{Contract}, and \textbf{Payment}, each backed by \textbf{PostgreSQL} for transactional data}
+
+      \resumeItem{Integrated a polyglot persistence layer: \textbf{MongoDB} for freelancer portfolios and threaded messaging, \textbf{Neo4j} for graph-based skill matching, \textbf{Elasticsearch} for full-text job search with filters, and \textbf{Redis} for caching active listings and session data}
+
+      \resumeItem{Implemented distributed communication using \textbf{OpenFeign} (REST), \textbf{RabbitMQ} (job alerts and proposal notifications), \textbf{Kafka} (analytics and audit trails), and \textbf{gRPC} (real-time messaging)}
+
+      \resumeItem{Applied key design patterns including \textbf{Saga} for contract completion workflows, \textbf{Observer} for the notification system, \textbf{Mediator} for dispute resolution, and \textbf{Builder} for complex job postings}
+
+      \resumeItem{Deployed on \textbf{Kubernetes} with Deployments for stateless services, \textbf{StatefulSets} for databases, ConfigMaps, Secrets, and Ingress routing; monitored platform health with \textbf{Prometheus} and \textbf{Grafana}}
+
+    \resumeItemListEnd
+
+  %-----------POETRY TEXT GENERATOR-----------
+
+  \resumeProjectHeading
+    {\textbf{Poetry Text Generator} $|$
+    \emph{PyTorch, Transformer Architecture, Deep Learning, NLP}}
+    {\href{https://github.com/youssefmmagdy/she3rgpt}{\underline{GitHub}}}
+
+    \resumeItemListStart
+
+      \resumeItem{Designed and implemented a \textbf{GPT-2-style Transformer model from scratch} based on the \textit{Attention is All You Need} paper, including token/positional embeddings, Multi-Head Self-Attention, and residual connections}
+
+      \resumeItem{Trained on an Arabic poetry corpus achieving coherent text generation with perplexity under 30}
+
+      \resumeItem{Produced a YouTube playlist explaining neural network concepts from differentiation through attention mechanisms}
+
+    \resumeItemListEnd
+
+  %-----------CLOUD-NATIVE AWS APPLICATION-----------
+
+  \resumeProjectHeading
+    {\textbf{Cloud-Native Web App on AWS} $|$
+    \emph{AWS (EC2, S3, DynamoDB, Lambda, CloudFront, CloudWatch, VPC, IAM)}}
+    {}
+
+    \resumeItemListStart
+
+      \resumeItem{Designed and deployed a highly available full-stack CRUD web application across \textbf{multiple EC2 instances} in different Availability Zones behind an \textbf{Elastic Load Balancer} and served via \textbf{CloudFront} for low-latency global delivery}
+
+      \resumeItem{Integrated \textbf{DynamoDB} for NoSQL data storage and \textbf{S3} for image uploads with versioning support; linked S3 objects to DynamoDB records for item-level image management}
+
+      \resumeItem{Implemented a \textbf{Lambda} function triggered on item creation to resize uploaded images, with \textbf{SNS} and \textbf{SQS} for event-driven notification and decoupled processing pipelines}
+
+      \resumeItem{Orchestrated containerized services with \textbf{Amazon EKS}; managed infrastructure with \textbf{CloudFormation}, monitored system health via \textbf{CloudWatch}, and enforced least-privilege access with \textbf{IAM} and \textbf{VPC} security groups}
+
+    \resumeItemListEnd
+
+  %-----------GRAPH-RAG CHATBOT-----------
+
+  \resumeProjectHeading
+    {\textbf{Graph-RAG E-Commerce Chatbot} $|$
+    \emph{Python, Neo4j, LangChain, Streamlit, HuggingFace}}
+    {}
+
+    \resumeItemListStart
+
+      \resumeItem{Built an intelligent product search assistant combining \textbf{Knowledge Graphs} with LLMs using hybrid retrieval: entity extraction with Cypher queries and embedding-based similarity search}
+
+      \resumeItem{Achieved \textbf{85\% query accuracy improvement} over traditional keyword-based search through graph-augmented retrieval}
+
+    \resumeItemListEnd
+
+  %-----------TEER ENTA-----------
+
+  \resumeProjectHeading
+    {\textbf{Teer Enta \textemdash{} Travel Platform} $|$
+    \emph{MongoDB, Express.js, React.js, Node.js, REST APIs}}
+    {}
+
+    \resumeItemListStart
+
+      \resumeItem{Developed a full-stack MERN travel platform featuring personalized trip recommendations and smart budget planning tools}
+
+    \resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+%-----------TECHNICAL SKILLS-----------
+
+\section{Technical Skills}
+
+\begin{itemize}[leftmargin=0.15in, label={}]
+
+  \small{\item{
+
+    \textbf{Languages}{%
+      : Python, Java, C, C++, C\#, JavaScript, TypeScript, Dart
+    } \\
+
+    \textbf{AI / ML}{%
+      : PyTorch, TensorFlow, Scikit-learn, LangChain, LLMs, RAG, Vector Databases (Pinecone, pgvector), Computer Vision, NLP
+    } \\
+
+    \textbf{AI Agents \& Automation}{%
+      : n8n, AI Agents, Tool Calling, Prompt Engineering, Workflow Automation, Webhooks, API Integrations, Human Handoff
+    } \\
+
+    \textbf{Mobile}{%
+      : Flutter, Riverpod, Real-Time Multiplayer (Nakama), TensorFlow Lite On-Device Inference
+    } \\
+
+    \textbf{Backend}{%
+      : Spring Boot, Node.js, FastAPI, ASP.NET, REST APIs, Microservices, gRPC, JWT Authentication
+    } \\
+
+    \textbf{Databases}{%
+      : PostgreSQL, DynamoDB, MongoDB, Neo4j, Redis, Elasticsearch
+    } \\
+
+    \textbf{Messaging \& Streaming}{%
+      : Apache Kafka, RabbitMQ, AWS SQS, AWS SNS
+    } \\
+
+    \textbf{Cloud \& DevOps}{%
+      : AWS (EC2, S3, Lambda, DynamoDB, EKS, ECS, CloudFront, SQS, SNS, CloudWatch, CloudFormation, ECR, IAM, VPC), Docker, Kubernetes, GitHub Actions, Prometheus, Grafana, CI/CD, Git
+    } \\
+
+    \textbf{Core Concepts}{%
+      : Data Structures, Algorithms, OOP, System Design, Distributed Systems, Agile/Scrum
+    } \\
+
+    \textbf{Focus Areas}{%
+      : Software Engineering, AI Engineering, AI Automation, Data Engineering, ML Engineering, Computer Vision
+    }
+
+  }}
+
+\end{itemize}
+
+%-----------LANGUAGES-----------
+
+\section{Languages}
+
+\begin{itemize}[leftmargin=0.15in, label={}]
+
+  \small{\item{
+
+    \textbf{Arabic}{: Native} $|$
+    \textbf{English}{: Fluent (C1)} $|$
+    \textbf{German}{: Fluent (C1)}
+
+  }}
+
+\end{itemize}
+
+%-------------------------------------------
+
+\end{document}
