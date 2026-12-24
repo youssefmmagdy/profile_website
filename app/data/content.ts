@@ -66,6 +66,7 @@ export const SKILL_GROUPS = [
       "Fine-tuning",
       "Embeddings",
       "RAG",
+      "AI Agents",
       "Knowledge Graphs",
       "Computer Vision",
       "TensorFlow Lite",
@@ -96,6 +97,7 @@ export const SKILL_GROUPS = [
       "PyTorch",
       "TensorFlow",
       "LangChain",
+      "n8n",
       "Hugging Face",
       "OpenCV",
       "Spring Boot",
@@ -103,6 +105,7 @@ export const SKILL_GROUPS = [
       "Flutter",
       "Riverpod",
       "React",
+      "Next.js",
       "Node.js",
       "Express.js",
       "Streamlit",
@@ -121,6 +124,7 @@ export const SKILL_GROUPS = [
       "Redis",
       "Elasticsearch",
       "FAISS",
+      "pgvector",
       "Firebase",
       "Supabase",
       "Power BI",
@@ -170,6 +174,7 @@ export const MARQUEE_TECH = [
   "Transformers",
   "LangChain",
   "RAG",
+  "n8n",
   "YOLO",
   "Neo4j",
   "FastAPI",
@@ -180,12 +185,37 @@ export const MARQUEE_TECH = [
   "Kafka",
   "Docker",
   "React",
+  "Next.js",
   "PostgreSQL",
 ];
 
 const ATTENTION_PAPER = "Attention is All You Need";
 
 export const PROJECTS: Project[] = [
+  {
+    title: "Delegivo — AI Customer Service Platform",
+    description:
+      "A live multi-tenant SaaS I built that turns a business's documents and website into a customer service agent, answering with cited sources in the customer's own language, including Egyptian Arabic. It runs on the website, WhatsApp and Telegram, and connects to Shopify, WooCommerce, Google Calendar, Calendly and more for orders and bookings. When a customer needs a person, the team takes over in the same chat with its full history, then hands it back to the AI. Built with Next.js and FastAPI, using pgvector retrieval, Celery workers, WebSocket messaging and PostgreSQL row-level security to isolate tenants.",
+    tools: [
+      "Next.js",
+      "FastAPI",
+      "RAG",
+      "OpenAI",
+      "PostgreSQL",
+      "pgvector",
+      "TypeScript",
+      "Python",
+      "Redis",
+      "Celery",
+      "WebSockets",
+      "Tailwind CSS",
+      "Docker",
+    ],
+    category: "ai",
+    link: "https://delegivo.com",
+    video: "https://lnkd.in/p/eyAhnFcQ",
+    featured: true,
+  },
   {
     title: "Deen Party — Social Party Game App",
     description:
@@ -208,6 +238,22 @@ export const PROJECTS: Project[] = [
     ],
     category: "web",
     link: "https://deenparty.com",
+    featured: true,
+  },
+  {
+    title: "Telegram Booking Agent — n8n Automation",
+    description:
+      "An AI agent built in n8n for an Upwork client, letting customers manage home service appointments without leaving Telegram. It answers service and pricing questions from a Google Docs knowledge base, checks availability, books and reschedules through Google Calendar, and logs every appointment in Google Sheets for the team. When a customer needs a person, it sends their username to support so a team member can message them directly.",
+    tools: [
+      "n8n",
+      "AI Agents",
+      "Telegram Bot",
+      "Google Calendar",
+      "Google Sheets",
+      "Google Docs",
+    ],
+    category: "ai",
+    video: "https://lnkd.in/p/ezGYDg6F",
     featured: true,
   },
   {
@@ -613,7 +659,7 @@ export const translations: Record<Locale, Dictionary> = {
       status: "Berlin, Germany",
       intro: "Hi, I am",
       description:
-        "I build intelligent systems — from Transformers written from scratch in PyTorch to retrieval-augmented chatbots, real-time multiplayer apps and cloud-native platforms on AWS. Currently finishing my B.Sc. in Computer Engineering at the German University in Cairo with an Excellent grade (GPA 1.6, German scale).",
+        "I build intelligent systems — from Transformers written from scratch in PyTorch to AI customer service agents, real-time multiplayer apps and cloud-native platforms on AWS. Currently finishing my B.Sc. in Computer Engineering at the German University in Cairo with an Excellent grade (GPA 1.6, German scale).",
       getInTouch: "Get in touch",
       viewProjects: "View projects",
       resume: "Résumé",
@@ -686,7 +732,7 @@ export const translations: Record<Locale, Dictionary> = {
       label: "Work",
       title: "Selected projects",
       intro:
-        "Deep learning research, RAG systems, real-time multiplayer products and cloud-native architecture.",
+        "AI agents and SaaS, deep learning research, RAG systems, real-time multiplayer products and cloud-native architecture.",
       filters: {
         all: "All",
         ai: "AI / ML",
@@ -755,7 +801,7 @@ export const translations: Record<Locale, Dictionary> = {
       status: "Berlin, Deutschland",
       intro: "Hallo, ich bin",
       description:
-        "Ich entwickle intelligente Systeme — von Transformern, die ich in PyTorch von Grund auf schreibe, über RAG-Chatbots und Echtzeit-Multiplayer-Apps bis hin zu Cloud-nativen Plattformen auf AWS. Aktuell schließe ich mein Studium der Computertechnik (B.Sc.) an der German University in Cairo mit der Note 1,6 (sehr gut) ab.",
+        "Ich entwickle intelligente Systeme — von Transformern, die ich in PyTorch von Grund auf schreibe, über KI-Agenten für den Kundenservice und Echtzeit-Multiplayer-Apps bis hin zu Cloud-nativen Plattformen auf AWS. Aktuell schließe ich mein Studium der Computertechnik (B.Sc.) an der German University in Cairo mit der Note 1,6 (sehr gut) ab.",
       getInTouch: "Kontakt aufnehmen",
       viewProjects: "Projekte ansehen",
       resume: "Lebenslauf",
@@ -828,7 +874,7 @@ export const translations: Record<Locale, Dictionary> = {
       label: "Arbeiten",
       title: "Ausgewählte Projekte",
       intro:
-        "Deep-Learning-Forschung, RAG-Systeme, Echtzeit-Multiplayer-Produkte und Cloud-native Architektur.",
+        "KI-Agenten und SaaS, Deep-Learning-Forschung, RAG-Systeme, Echtzeit-Multiplayer-Produkte und Cloud-native Architektur.",
       filters: {
         all: "Alle",
         ai: "KI / ML",
@@ -841,7 +887,7 @@ export const translations: Record<Locale, Dictionary> = {
       count: (shown, total) => `${shown} von ${total} sichtbar`,
       featured: "Highlight",
       openProject: "Projektlink öffnen",
-      viewSource: "Quellcode ansehen",
+        viewSource: "Quellcode ansehen",
       download: "Build herunterladen",
       watchDemo: "Demo ansehen",
     },

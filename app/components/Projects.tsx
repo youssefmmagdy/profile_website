@@ -16,7 +16,7 @@ import { revealDelay } from "../lib/ui";
 type Filter = "all" | ProjectCategory;
 
 const FILTERS: Filter[] = ["all", "ai", "web", "cloud", "systems"];
-const PREVIEW_COUNT = 6;
+const PREVIEW_COUNT = 9;
 /** Tools beyond this are collapsed into a "+N" chip to keep cards even. */
 const TOOL_LIMIT = 6;
 
@@ -114,9 +114,12 @@ function ProjectCard({
         </div>
       </div>
 
-      <p className="mt-3 line-clamp-5 flex-1 text-[13.5px] leading-relaxed text-dim">
-        {project.description}
-      </p>
+      {/* The wrapper grows, not the clamped text, or hidden lines would show. */}
+      <div className="mt-3 flex-1">
+        <p className="line-clamp-5 text-[13.5px] leading-relaxed text-dim">
+          {project.description}
+        </p>
+      </div>
 
       <ul className="mt-4 flex flex-wrap gap-1.5">
         {project.tools.slice(0, TOOL_LIMIT).map((tool) => (
@@ -217,7 +220,7 @@ export default function Projects({ t }: { t: Dictionary }) {
             type="search"
             value={query}
             onChange={(event) => setQuery(event.target.value)}
-            placeholder="PyTorch, RAG, Kubernetes…"
+            placeholder="PyTorch, n8n, Kubernetes…"
             className="w-full rounded-full border border-line bg-surface py-2 pl-9 pr-3 text-[13px] text-ink outline-none transition-colors placeholder:text-mute focus:border-accent/50"
           />
         </label>
